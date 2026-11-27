@@ -1,0 +1,10 @@
+[
+  {
+    "submission_id": "model-alpha-01",
+    "response_text": "By the FLP impossibility theorem, deterministic consensus requires partial synchrony for liveness. In TLA+, model the network as an unordered set of in-flight messages to capture arbitrary reordering."
+  },
+  {
+    "submission_id": "model-beta-02",
+    "response_text": "As an AI language model, TLA+ automatically reorders FIFO queues and guarantees liveness under asynchronous timing."
+  }
+]

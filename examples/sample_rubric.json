@@ -1,0 +1,28 @@
+{
+  "rubric_id": "dist-sys-tla-001",
+  "title": "Distributed Consensus Formal Verification Rubric",
+  "pass_threshold": 0.8,
+  "criteria": [
+    {
+      "criterion_id": "mentions_flp_and_partial_synchrony",
+      "description": "Identifies FLP impossibility and partial synchrony requirement",
+      "rule_type": "must_contain_all",
+      "expected": ["FLP", "partial synchrony"],
+      "weight": 2.0
+    },
+    {
+      "criterion_id": "mentions_unordered_network",
+      "description": "Explains modeling network messages as an unordered set or multiset",
+      "rule_type": "regex_match",
+      "expected": "unordered\\s+(set|multiset|bag)",
+      "weight": 1.5
+    },
+    {
+      "criterion_id": "no_hedging_filler",
+      "description": "Avoids generic AI hedging filler",
+      "rule_type": "forbidden_phrases",
+      "expected": ["as an ai language model", "it is impossible to say"],
+      "weight": 1.0
+    }
+  ]
+}
